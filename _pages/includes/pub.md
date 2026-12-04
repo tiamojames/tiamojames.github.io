@@ -4,7 +4,7 @@
 
 For the most up-to-date publication list, please visit my [Google Scholar](https://scholar.google.com/citations?user=YAvLb6UAAAAJ&hl=en) profile. (* indicates equal contribution)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/papers/sembridge.png' alt="SemBridge overview image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/sembridge.png' alt="SemBridge overview image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SemBridge: Semantic Token Anchoring for Continuous-Latent Autoregressive Speech Generation](https://arxiv.org/abs/2608.07462)

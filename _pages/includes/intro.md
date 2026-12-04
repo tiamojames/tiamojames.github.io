@@ -8,6 +8,7 @@ My research focuses on speech generation and spoken interaction, including text-
 
 ## 🔥 News
 
+- *2026.12*: &nbsp;🎉 [SemBridge](https://arxiv.org/abs/2608.07462) is accepted by AAAI 2027.
 - *2026.10*: &nbsp;🎉 The inference code and checkpoints of [SemBridge](https://github.com/ASLP-lab/SemBridge) are released!
 - *2026.09*: &nbsp;🎉 [X-Pred MeanFlow](https://arxiv.org/abs/2609.12728) is accepted by ISCSLP 2026.
 - *2026.08*: &nbsp;📄 [SemBridge](https://arxiv.org/abs/2608.07462) is released on arXiv.
